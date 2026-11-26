@@ -1,0 +1,13 @@
+{
+  "originalURLs": {
+    "shaders/Henry---Dithered-Fading-5e21d46a-f038-4f16-a0c9-a1bbd36a871e/assets/texture-8de67b89a624892143b506c3987f02efe0d8cbf0f7b696639a1e869d4d1c1d97.png": [
+      "https://i.imgur.com/Gxv813v.png"
+    ]
+  },
+  "tweakSources": {
+    "shaders/Henry---Dithered-Fading-5e21d46a-f038-4f16-a0c9-a1bbd36a871e/tweaks.json": {
+      "/baseline/sketch/Uniforms/u_tex_sims": "https://i.imgur.com/Gxv813v.png",
+      "/variations/default/sketch/Uniforms/u_tex_sims": "https://i.imgur.com/Gxv813v.png"
+    }
+  }
+}

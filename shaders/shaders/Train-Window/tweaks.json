@@ -1,0 +1,191 @@
+{
+  "main": "default",
+  "baseline": {
+    "duration": 120,
+    "fadeInOut": false,
+    "fadeInDuration": 3,
+    "fadeOutDuration": 5,
+    "sketch": {
+      "Uniforms": {
+        "ifWindow": 1,
+        "fieldOfView": 100,
+        "cameraYaw": 0,
+        "cameraPitch": 0.077,
+        "u_tex_floor": "noise/Cracks_Cracks_8.png",
+        "u_tex_clouds": "noise/Turbulence_Turbulence_1.png",
+        "u_tex_dither": "math/BayerDither8x8.png",
+        "u_tex_windowglass": "lukesgenerictextures/marble_black.png",
+        "u_tex_windowframe": "lukesgenerictextures/dirty_metal_door.png",
+        "u_tex_star": "color/tex_eff_aura05.png",
+        "u_tex_mountain": "lukesgenerictextures/vibrant_green_grass.png"
+      },
+      "Timeline: record": {
+        "duration": 1,
+        "weight": 1
+      }
+    },
+    "passes": {
+      "Main": {
+        "enabled": true,
+        "downsample": 0.75
+      }
+    },
+    "timelines": [
+      {
+        "id": "record",
+        "active": false
+      }
+    ],
+    "fixedResolution": null,
+    "maxResolution": 1920
+  },
+  "variations": {
+    "default": {
+      "sketch": {
+        "Uniforms": {
+          "ifWindow": 1,
+          "fieldOfView": 100,
+          "cameraYaw": 0,
+          "cameraPitch": 0.077,
+          "u_tex_floor": "noise/Cracks_Cracks_8.png",
+          "u_tex_clouds": "noise/Turbulence_Turbulence_1.png",
+          "u_tex_dither": "math/BayerDither8x8.png",
+          "u_tex_windowglass": "lukesgenerictextures/marble_black.png",
+          "u_tex_windowframe": "lukesgenerictextures/wood_tiny.png",
+          "u_tex_star": "color/tex_eff_aura05.png",
+          "u_tex_mountain": "lukesgenerictextures/vibrant_green_grass.png"
+        },
+        "Timeline: record": {
+          "duration": 1,
+          "weight": 1
+        }
+      },
+      "timelines": [
+        {
+          "id": "record",
+          "keyframes": [],
+          "sections": []
+        }
+      ]
+    }
+  },
+  "exportPlayer": {
+    "controls": [
+      {
+        "name": "ifWindow",
+        "type": "float",
+        "components": 1,
+        "defaultValue": [
+          0
+        ],
+        "min": 0,
+        "max": 1,
+        "folder": "Uniforms",
+        "isColor": false,
+        "annotated": false
+      },
+      {
+        "name": "fieldOfView",
+        "type": "float",
+        "components": 1,
+        "defaultValue": [
+          0
+        ],
+        "min": 10,
+        "max": 100,
+        "folder": "Uniforms",
+        "isColor": false,
+        "annotated": true
+      },
+      {
+        "name": "cameraYaw",
+        "type": "float",
+        "components": 1,
+        "defaultValue": [
+          0
+        ],
+        "min": -0.1,
+        "max": 0.1,
+        "folder": "Uniforms",
+        "isColor": false,
+        "annotated": true
+      },
+      {
+        "name": "cameraPitch",
+        "type": "float",
+        "components": 1,
+        "defaultValue": [
+          0
+        ],
+        "min": -0.1,
+        "max": 0.1,
+        "folder": "Uniforms",
+        "isColor": false,
+        "annotated": true
+      }
+    ],
+    "title": "Henry W3 Assignment: Train Window",
+    "includes": [
+      "common.frag"
+    ],
+    "audioCount": 0,
+    "playback": {
+      "duration": 120,
+      "fadeInOut": false,
+      "fadeInDuration": 3,
+      "fadeOutDuration": 5
+    },
+    "duration": 120,
+    "saved": {
+      "ifWindow": 1,
+      "fieldOfView": 100,
+      "cameraYaw": 0,
+      "cameraPitch": 0.077,
+      "u_tex_floor": "../../assets/noise/Cracks_Cracks_8.webp",
+      "u_tex_clouds": "../../assets/noise/Turbulence_Turbulence_1.webp",
+      "u_tex_dither": "../../assets/math/BayerDither8x8.webp",
+      "u_tex_windowglass": "../../assets/lukesgenerictextures/marble_black.avif",
+      "u_tex_windowframe": "../../assets/lukesgenerictextures/wood_tiny.avif",
+      "u_tex_star": "../../assets/color/tex_eff_aura05.avif",
+      "u_tex_mountain": "../../assets/lukesgenerictextures/vibrant_green_grass.avif"
+    },
+    "aspect": null,
+    "textures": {
+      "u_tex_floor": {
+        "url": "../../assets/noise/Cracks_Cracks_8.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_clouds": {
+        "url": "../../assets/noise/Turbulence_Turbulence_1.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_dither": {
+        "url": "../../assets/math/BayerDither8x8.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_windowglass": {
+        "url": "../../assets/lukesgenerictextures/marble_black.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_windowframe": {
+        "url": "../../assets/lukesgenerictextures/wood_tiny.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_star": {
+        "url": "../../assets/color/tex_eff_aura05.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_mountain": {
+        "url": "../../assets/lukesgenerictextures/vibrant_green_grass.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      }
+    }
+  }
+}

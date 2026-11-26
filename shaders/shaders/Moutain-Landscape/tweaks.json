@@ -1,0 +1,119 @@
+{
+  "main": "default",
+  "baseline": {
+    "duration": 120,
+    "fadeInOut": false,
+    "fadeInDuration": 3,
+    "fadeOutDuration": 5,
+    "sketch": {
+      "Uniforms": {
+        "fieldOfView": 75.1,
+        "u_cameraType": 0,
+        "u_light_tex1": "color/tex_eff_fire02.png",
+        "u_light_tex2": "color/tex_eff_aura04_brighter.png"
+      },
+      "Timeline: record": {
+        "duration": 1,
+        "weight": 1
+      }
+    },
+    "passes": {
+      "Main": {
+        "enabled": true,
+        "downsample": 0.75
+      }
+    },
+    "timelines": [
+      {
+        "id": "record",
+        "active": false
+      }
+    ],
+    "fixedResolution": null,
+    "maxResolution": 1920
+  },
+  "variations": {
+    "default": {
+      "sketch": {
+        "Uniforms": {
+          "fieldOfView": 75.1,
+          "u_cameraType": 0,
+          "u_light_tex1": "color/tex_eff_fire02.png",
+          "u_light_tex2": "color/tex_eff_aura04_brighter.png"
+        },
+        "Timeline: record": {
+          "duration": 1,
+          "weight": 1
+        }
+      },
+      "timelines": [
+        {
+          "id": "record",
+          "keyframes": [],
+          "sections": []
+        }
+      ]
+    }
+  },
+  "exportPlayer": {
+    "controls": [
+      {
+        "name": "fieldOfView",
+        "type": "float",
+        "components": 1,
+        "defaultValue": [
+          0
+        ],
+        "min": 10,
+        "max": 100,
+        "folder": "Uniforms",
+        "isColor": false,
+        "annotated": true
+      },
+      {
+        "name": "u_cameraType",
+        "type": "float",
+        "components": 1,
+        "defaultValue": [
+          0
+        ],
+        "min": 0,
+        "max": 2,
+        "folder": "Uniforms",
+        "isColor": false,
+        "annotated": true
+      }
+    ],
+    "title": "Henry Combined Shaders",
+    "includes": [
+      "common.frag"
+    ],
+    "audioCount": 0,
+    "playback": {
+      "duration": 120,
+      "fadeInOut": false,
+      "fadeInDuration": 3,
+      "fadeOutDuration": 5
+    },
+    "duration": 120,
+    "saved": {
+      "fieldOfView": 75.1,
+      "u_cameraType": 0,
+      "u_light_tex1": "../../assets/color/tex_eff_fire02.avif",
+      "u_light_tex2": "../../assets/color/tex_eff_aura04_brighter.avif"
+    },
+    "aspect": null,
+    "textures": {
+      "u_light_tex1": {
+        "url": "../../assets/color/tex_eff_fire02.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_light_tex2": {
+        "url": "../../assets/color/tex_eff_aura04_brighter.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      }
+    }
+  }
+}

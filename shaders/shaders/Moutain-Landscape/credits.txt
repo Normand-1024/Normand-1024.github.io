@@ -1,0 +1,10 @@
+Sketch: Henry Combined Shaders
+Created by: Henry Zhou
+
+Third party content:
+
+- NOVA Shader sample textures, CyberAgent, Inc., License MIT. (https://github.com/CyberAgentGameEntertainment/NovaShader)
+MIT License, Copyright 2021 CyberAgent, Inc.
+  Files:
+  - color/tex_eff_fire02.png
+  - color/tex_eff_aura04_brighter.png

@@ -1,0 +1,117 @@
+{
+  "main": "default",
+  "baseline": {
+    "duration": 120,
+    "fadeInOut": false,
+    "fadeInDuration": 3,
+    "fadeOutDuration": 5,
+    "sketch": {
+      "Uniforms": {
+        "fadeStart": 0,
+        "u_tex_dither": "math/BayerDither8x8.png",
+        "u_tex_smoke1": "noise/Perlin_Perlin_10.png",
+        "u_tex_smoke2": "noise/Perlin_Perlin_23.png",
+        "u_tex_sims": "./assets/texture-8de67b89a624892143b506c3987f02efe0d8cbf0f7b696639a1e869d4d1c1d97.png"
+      },
+      "Timeline: record": {
+        "duration": 1,
+        "weight": 1
+      }
+    },
+    "passes": {
+      "Main": {
+        "enabled": true,
+        "downsample": 0.75
+      }
+    },
+    "timelines": [
+      {
+        "id": "record",
+        "active": false
+      }
+    ],
+    "fixedResolution": null,
+    "maxResolution": 1920
+  },
+  "variations": {
+    "default": {
+      "sketch": {
+        "Uniforms": {
+          "fadeStart": 0.79,
+          "u_tex_dither": "math/BayerDither8x8.png",
+          "u_tex_smoke1": "noise/Perlin_Perlin_10.png",
+          "u_tex_smoke2": "noise/Perlin_Perlin_23.png",
+          "u_tex_sims": "./assets/texture-8de67b89a624892143b506c3987f02efe0d8cbf0f7b696639a1e869d4d1c1d97.png"
+        },
+        "Timeline: record": {
+          "duration": 1,
+          "weight": 1
+        }
+      },
+      "timelines": [
+        {
+          "id": "record",
+          "keyframes": [],
+          "sections": []
+        }
+      ]
+    }
+  },
+  "exportPlayer": {
+    "controls": [
+      {
+        "name": "fadeStart",
+        "type": "float",
+        "components": 1,
+        "defaultValue": [
+          0
+        ],
+        "min": 0,
+        "max": 1,
+        "folder": "Uniforms",
+        "isColor": false,
+        "annotated": false
+      }
+    ],
+    "title": "Henry - Dithered  Fading",
+    "includes": [
+      "common.frag"
+    ],
+    "audioCount": 0,
+    "playback": {
+      "duration": 120,
+      "fadeInOut": false,
+      "fadeInDuration": 3,
+      "fadeOutDuration": 5
+    },
+    "duration": 120,
+    "saved": {
+      "fadeStart": 0.79,
+      "u_tex_dither": "../../assets/math/BayerDither8x8.webp",
+      "u_tex_smoke1": "../../assets/noise/Perlin_Perlin_10.webp",
+      "u_tex_smoke2": "../../assets/noise/Perlin_Perlin_23.webp",
+      "u_tex_sims": "./assets/texture-8de67b89a624892143b506c3987f02efe0d8cbf0f7b696639a1e869d4d1c1d97.png"
+    },
+    "aspect": null,
+    "textures": {
+      "u_tex_dither": {
+        "url": "../../assets/math/BayerDither8x8.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_smoke1": {
+        "url": "../../assets/noise/Perlin_Perlin_10.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_smoke2": {
+        "url": "../../assets/noise/Perlin_Perlin_23.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_sims": {
+        "url": "./assets/texture-8de67b89a624892143b506c3987f02efe0d8cbf0f7b696639a1e869d4d1c1d97.png"
+      }
+    }
+  }
+}

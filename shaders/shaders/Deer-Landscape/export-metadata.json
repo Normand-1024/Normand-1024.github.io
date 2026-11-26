@@ -1,0 +1,18 @@
+{
+  "originalURLs": {
+    "shaders/Henry-W4-Deer-Landscape-8d4d742f-a5ee-4dd6-9f8b-e726240c9c42/assets/texture-a18731e17495fca74a8f03e0785f72380d8e0e5b5760626d896a70430be7d954.jpg": [
+      "https://media.freestocktextures.com/cache/d6/ce/d6cec2cf2787bc8c8964b7459bb05227.jpg"
+    ],
+    "shaders/Henry-W4-Deer-Landscape-8d4d742f-a5ee-4dd6-9f8b-e726240c9c42/assets/texture-cf8b743efcbf7c081235f6ce3984611f6066807cbb73425d9e08a3cbdd523a3d.png": [
+      "https://pngimg.com/uploads/deer/deer_PNG10183.png"
+    ]
+  },
+  "tweakSources": {
+    "shaders/Henry-W4-Deer-Landscape-8d4d742f-a5ee-4dd6-9f8b-e726240c9c42/tweaks.json": {
+      "/baseline/sketch/Uniforms/u_tex_nightsky": "https://media.freestocktextures.com/cache/d6/ce/d6cec2cf2787bc8c8964b7459bb05227.jpg",
+      "/baseline/sketch/Uniforms/u_tex_deer": "https://pngimg.com/uploads/deer/deer_PNG10183.png",
+      "/variations/default/sketch/Uniforms/u_tex_nightsky": "https://media.freestocktextures.com/cache/d6/ce/d6cec2cf2787bc8c8964b7459bb05227.jpg",
+      "/variations/default/sketch/Uniforms/u_tex_deer": "https://pngimg.com/uploads/deer/deer_PNG10183.png"
+    }
+  }
+}

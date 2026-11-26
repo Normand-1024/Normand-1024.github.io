@@ -1,0 +1,162 @@
+{
+  "main": "default",
+  "baseline": {
+    "duration": 120,
+    "fadeInOut": false,
+    "fadeInDuration": 3,
+    "fadeOutDuration": 5,
+    "sketch": {
+      "Uniforms": {
+        "u_tex_nightsky": "./assets/texture-a18731e17495fca74a8f03e0785f72380d8e0e5b5760626d896a70430be7d954.jpg",
+        "u_tex_floor": "noise/Cracks_Cracks_8.png",
+        "u_tex_clouds": "noise/Turbulence_Turbulence_1.png",
+        "u_tex_dither": "math/BayerDither8x8.png",
+        "u_tex_windowglass": "lukesgenerictextures/marble_black.png",
+        "u_tex_windowframe": "lukesgenerictextures/green_metal_crystals.png",
+        "u_tex_star": "color/tex_eff_aura05.png",
+        "u_tex_grass": "lukesgenerictextures/little_flower_grass.png",
+        "u_tex_flame": "lukesgenerictextures/green_metal_crystals.png",
+        "u_tex_water": "lukesgenerictextures/clouds.png",
+        "u_tex_water_alpha": "color/tex_eff_loop_buff02.png",
+        "u_tex_deer": "./assets/texture-cf8b743efcbf7c081235f6ce3984611f6066807cbb73425d9e08a3cbdd523a3d.png"
+      },
+      "Timeline: record": {
+        "duration": 1,
+        "weight": 1
+      }
+    },
+    "passes": {
+      "Main": {
+        "enabled": true,
+        "downsample": 0.75
+      }
+    },
+    "timelines": [
+      {
+        "id": "record",
+        "active": false
+      }
+    ],
+    "fixedResolution": null,
+    "maxResolution": 1920
+  },
+  "variations": {
+    "default": {
+      "sketch": {
+        "Uniforms": {
+          "u_tex_nightsky": "./assets/texture-a18731e17495fca74a8f03e0785f72380d8e0e5b5760626d896a70430be7d954.jpg",
+          "u_tex_floor": "noise/Cracks_Cracks_8.png",
+          "u_tex_clouds": "noise/Turbulence_Turbulence_1.png",
+          "u_tex_dither": "math/BayerDither8x8.png",
+          "u_tex_windowglass": "lukesgenerictextures/marble_black.png",
+          "u_tex_windowframe": "lukesgenerictextures/green_metal_crystals.png",
+          "u_tex_star": "color/tex_eff_aura05.png",
+          "u_tex_grass": "lukesgenerictextures/little_flower_grass.png",
+          "u_tex_flame": "lukesgenerictextures/green_metal_crystals.png",
+          "u_tex_water": "lukesgenerictextures/clouds.png",
+          "u_tex_water_alpha": "color/tex_eff_loop_buff02.png",
+          "u_tex_deer": "./assets/texture-cf8b743efcbf7c081235f6ce3984611f6066807cbb73425d9e08a3cbdd523a3d.png"
+        },
+        "Timeline: record": {
+          "duration": 1,
+          "weight": 1
+        }
+      },
+      "timelines": [
+        {
+          "id": "record",
+          "keyframes": [],
+          "sections": []
+        }
+      ]
+    }
+  },
+  "exportPlayer": {
+    "controls": [],
+    "title": "Henry W4: Deer Landscape",
+    "includes": [
+      "common.frag"
+    ],
+    "audioCount": 0,
+    "playback": {
+      "duration": 120,
+      "fadeInOut": false,
+      "fadeInDuration": 3,
+      "fadeOutDuration": 5
+    },
+    "duration": 120,
+    "saved": {
+      "u_tex_nightsky": "./assets/texture-a18731e17495fca74a8f03e0785f72380d8e0e5b5760626d896a70430be7d954.jpg",
+      "u_tex_floor": "../../assets/noise/Cracks_Cracks_8.webp",
+      "u_tex_clouds": "../../assets/noise/Turbulence_Turbulence_1.webp",
+      "u_tex_dither": "../../assets/math/BayerDither8x8.webp",
+      "u_tex_windowglass": "../../assets/lukesgenerictextures/marble_black.avif",
+      "u_tex_windowframe": "../../assets/lukesgenerictextures/green_metal_crystals.avif",
+      "u_tex_star": "../../assets/color/tex_eff_aura05.avif",
+      "u_tex_grass": "../../assets/lukesgenerictextures/little_flower_grass.avif",
+      "u_tex_flame": "../../assets/lukesgenerictextures/green_metal_crystals.avif",
+      "u_tex_water": "../../assets/lukesgenerictextures/clouds.avif",
+      "u_tex_water_alpha": "../../assets/color/tex_eff_loop_buff02.avif",
+      "u_tex_deer": "./assets/texture-cf8b743efcbf7c081235f6ce3984611f6066807cbb73425d9e08a3cbdd523a3d.png"
+    },
+    "aspect": null,
+    "textures": {
+      "u_tex_nightsky": {
+        "url": "./assets/texture-a18731e17495fca74a8f03e0785f72380d8e0e5b5760626d896a70430be7d954.jpg"
+      },
+      "u_tex_floor": {
+        "url": "../../assets/noise/Cracks_Cracks_8.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_clouds": {
+        "url": "../../assets/noise/Turbulence_Turbulence_1.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_dither": {
+        "url": "../../assets/math/BayerDither8x8.webp",
+        "colorSpace": "data",
+        "hdr": false
+      },
+      "u_tex_windowglass": {
+        "url": "../../assets/lukesgenerictextures/marble_black.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_windowframe": {
+        "url": "../../assets/lukesgenerictextures/green_metal_crystals.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_star": {
+        "url": "../../assets/color/tex_eff_aura05.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_grass": {
+        "url": "../../assets/lukesgenerictextures/little_flower_grass.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_flame": {
+        "url": "../../assets/lukesgenerictextures/green_metal_crystals.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_water": {
+        "url": "../../assets/lukesgenerictextures/clouds.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_water_alpha": {
+        "url": "../../assets/color/tex_eff_loop_buff02.avif",
+        "colorSpace": "srgb",
+        "hdr": false
+      },
+      "u_tex_deer": {
+        "url": "./assets/texture-cf8b743efcbf7c081235f6ce3984611f6066807cbb73425d9e08a3cbdd523a3d.png"
+      }
+    }
+  }
+}

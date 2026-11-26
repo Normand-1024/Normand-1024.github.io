@@ -1,0 +1,32 @@
+Sketch: Henry W4: Deer Landscape
+Created by: Henry Zhou
+
+Notes
+Change what we see in the train window (This version with simpler camera ray)
+
+Third party content:
+  Files:
+  - ./assets/texture-a18731e17495fca74a8f03e0785f72380d8e0e5b5760626d896a70430be7d954.jpg
+  - ./assets/texture-cf8b743efcbf7c081235f6ce3984611f6066807cbb73425d9e08a3cbdd523a3d.png
+
+- Noise Texture Pack (768 textures, 18 categories), Screaming Brain Studios, License CC0-1.0. (https://opengameart.org/content/700-noise-textures)
+  Files:
+  - noise/Cracks_Cracks_8.png
+  - noise/Turbulence_Turbulence_1.png
+
+- Math / dither matrices, Fernando Ramallo, License CC0-1.0.
+  Files:
+  - math/BayerDither8x8.png
+
+- Luke's Generic Textures, Luke Vincent (photos by Luke Vincent and Tiana Young), License CC0-1.0. (https://lukewasthefish.itch.io/lukes-generic-textures)
+  Files:
+  - lukesgenerictextures/marble_black.png
+  - lukesgenerictextures/green_metal_crystals.png
+  - lukesgenerictextures/little_flower_grass.png
+  - lukesgenerictextures/clouds.png
+
+- NOVA Shader sample textures, CyberAgent, Inc., License MIT. (https://github.com/CyberAgentGameEntertainment/NovaShader)
+MIT License, Copyright 2021 CyberAgent, Inc.
+  Files:
+  - color/tex_eff_aura05.png
+  - color/tex_eff_loop_buff02.png
